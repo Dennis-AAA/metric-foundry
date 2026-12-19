@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T00:08:40Z",
- "mode": "weekly",
+ "generated_at": "2026-12-19T01:29:19Z",
+ "mode": "daily",
  "as_of": {
   "prices": "2026-12-18",
   "vol_indices": "2026-12-18",
@@ -23,12 +23,12 @@
   {
    "name": "SPY 期权链",
    "status": "ok",
-   "detail": "12 个到期, OI 8,965,434"
+   "detail": "12 个到期, OI 8,965,417"
   },
   {
    "name": "TLT 期权链",
    "status": "ok",
-   "detail": "10 个到期, OI 5,743,492"
+   "detail": "10 个到期, OI 5,742,782"
   },
   {
    "name": "FXE 期权链",
@@ -43,12 +43,12 @@
   {
    "name": "GLD 期权链",
    "status": "ok",
-   "detail": "11 个到期, OI 2,473,906"
+   "detail": "11 个到期, OI 2,473,899"
   },
   {
    "name": "USO 期权链",
    "status": "ok",
-   "detail": "9 个到期, OI 517,492"
+   "detail": "9 个到期, OI 517,343"
   }
  ],
  "notes": {
@@ -1726,7 +1726,7 @@
      "flip": 79.32,
      "spot": 80.34,
      "spot_vs_flip_pct": 1.28,
-     "total_oi": 3840055,
+     "total_oi": 3839345,
      "n_expiries": 8,
      "max_dte": 41,
      "proxy": "TLT",
@@ -3189,7 +3189,7 @@
     "why": [
      "IV 1年分位 100%",
      "IV/RV20 溢价 +145%",
-     "无公开IV指数：分位数基于本看板累计的 62 个日度 IV 快照"
+     "无公开IV指数：分位数基于本看板累计的 63 个日度 IV 快照"
     ]
    },
    "skew": {
@@ -4320,7 +4320,7 @@
     "why": [
      "IV 1年分位 40%",
      "IV/RV20 溢价 +128%",
-     "无公开IV指数：分位数基于本看板累计的 62 个日度 IV 快照"
+     "无公开IV指数：分位数基于本看板累计的 63 个日度 IV 快照"
     ]
    },
    "skew": {
@@ -5488,7 +5488,7 @@
      "flip": 351.29,
      "spot": 333.99,
      "spot_vs_flip_pct": -4.92,
-     "total_oi": 1888519,
+     "total_oi": 1888512,
      "n_expiries": 9,
      "max_dte": 41,
      "proxy": "GLD",
@@ -6992,7 +6992,7 @@
      "flip": 133.23,
      "spot": 136.62,
      "spot_vs_flip_pct": 2.54,
-     "total_oi": 325682,
+     "total_oi": 325533,
      "n_expiries": 7,
      "max_dte": 41,
      "proxy": "USO",
